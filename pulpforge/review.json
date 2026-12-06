@@ -1,0 +1,17 @@
+{
+  "gallery_reviewed": true,
+  "reviewed_at": "2026-12-05T01:25-06:00",
+  "generator_version": "1.0.0",
+  "images": 32,
+  "by_style": {"print": 16, "cartoon": 8, "pixel": 8},
+  "how": "tools/make_gallery.py output opened and inspected image by image plus the three contact sheets",
+  "fixed_during_review": [
+    "figure silhouette holes where mirrored parts overlapped (keyline crossing the dog's face)",
+    "radial tick lines in die-cut borders (unbevelled stroke joins in grow/outline)",
+    "die-cut keyline tracing internal union pieces",
+    "figure colour matching the disc/backdrop behind it (hotdog on red sun, kraken on orange)",
+    "pixel: empty sticker ribbon, word-gap sliver in titles, half dots at lattice edges, blotchy contour backdrop, mustard over hotdog face",
+    "paint/brush-streak finish removed entirely (owner feedback on the dog piece)"
+  ],
+  "open_issues": []
+}

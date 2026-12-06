@@ -1,0 +1,9 @@
+{
+  "name": "pulpsaint-hosted",
+  "private": true,
+  "version": "1.0.4",
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/containers": "^0.3.7"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "engine": "graphforge",
+  "github": "",
+  "track": "main",
+  "remote": "origin",
+  "min_version": "0.6.1",
+  "policy": "auto_pull_if_clean",
+  "local_candidates": [],
+  "require_product_laws": true,
+  "note": "PulpForge laws for Pulpsaint. min_version 0.6.1 covers the APIs used here (StateGraph, require_law, consumer_gate). Set GRAPHFORGE_ROOT or install the graphforge package."
+}

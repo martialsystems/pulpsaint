@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Pulpsaint, please cite it as below and link back to the repository."
+type: software
+title: "Pulpsaint"
+abstract: "A procedural gig-poster, sticker and pixel-art generator in Python. No learned model and no raster assets."
+authors:
+  - name: "Martial Games"
+repository-code: "https://github.com/martialsystems/pulpsaint"
+url: "https://pulpsaint.martialgames.net"
+license: MIT
+version: "1.0.8"
+date-released: "2026-12-06"
+keywords:
+  - procedural generation
+  - gig posters
+  - pixel art
+  - halftone

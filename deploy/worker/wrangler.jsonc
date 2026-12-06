@@ -1,0 +1,31 @@
+{
+  "name": "pulpsaint",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "../../pulpsaint/static/paper",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "routes": [{ "pattern": "pulpsaint.martialgames.net", "custom_domain": true }],
+  "ratelimits": [
+    { "name": "LIMITER", "namespace_id": "4417", "simple": { "limit": 24, "period": 60 } }
+  ],
+  "durable_objects": { "bindings": [{ "name": "RENDERER", "class_name": "Renderer" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Renderer"] }],
+  // Container image: replace ${CLOUDFLARE_ACCOUNT_ID} with your account id,
+  // or set it in the image tag you pass to deploy/build_image.sh.
+  "containers": [
+    {
+      "class_name": "Renderer",
+      "image": "registry.cloudflare.com/${CLOUDFLARE_ACCOUNT_ID}/pulpsaint:1.0.8",
+      "instance_type": "basic",
+      "max_instances": 2
+    }
+  ]
+}

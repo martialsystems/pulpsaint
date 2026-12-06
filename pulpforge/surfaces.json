@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "pulpforge",
+  "name": "PulpForge",
+  "github": "martialsystems/pulpsaint",
+  "track": "main",
+  "remote": "origin",
+  "site": {
+    "board_url": "",
+    "data_urls": [],
+    "local_data": ["pulpforge/review.json"],
+    "sha_fields": []
+  },
+  "cloud": [],
+  "verify_cmd": ["python3", "pulpforge/scripts/sanity_pulpforge.py"],
+  "note": "Pulpsaint procedural art generator (MIT licensed). No hosted surface; laws gate release/push."
+}

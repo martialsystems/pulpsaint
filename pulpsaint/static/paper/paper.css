@@ -1,0 +1,64 @@
+/* Pulpsaint math paper. Matches the look of the Martial PDF reference: serif body, bold sans headings,
+   numbered sections, tables with header rows, figures with captions. */
+/* Body text is Times New Roman 12 pt. Printing embeds Liberation Serif (SIL OFL 1.1), the metric-compatible
+   stand-in, because Times New Roman cannot be embedded and redistributed; screens use Times New Roman when installed. */
+:root { --serif: "Times New Roman", "Liberation Serif", Times, serif; }
+@media print { :root { --serif: "Liberation Serif", "Times New Roman", Times, serif; } }
+@page { size: A4; margin: 20mm 20mm 24mm 20mm; }
+* { box-sizing: border-box; }
+html { background: #fff; }
+body { font: 12pt/1.38 var(--serif); color: #111; max-width: 170mm; margin: 0 auto; padding: 0 4mm; hyphens: auto; }
+h1, h2, h3, h4, .sans, caption, figcaption, .algo-title, th { font-family: var(--serif); }
+h1 { font-size: 24pt; line-height: 1.2; margin: 6mm 0 2mm; }
+h2 { font-size: 16pt; margin: 8mm 0 2.4mm; break-after: avoid; border-bottom: 0.6pt solid #cfcfd6; padding-bottom: 1mm; }
+h3 { font-size: 13.5pt; margin: 5mm 0 1.6mm; break-after: avoid; }
+h4 { font-size: 12pt; margin: 3.5mm 0 1mm; break-after: avoid; }
+h2 .num, h3 .num { color: #00707a; margin-right: 2.2mm; }
+p { margin: 0 0 2.6mm; text-align: left; orphans: 3; widows: 3; }
+a { color: #0b5cad; text-decoration: none; }
+.titleblock { border-bottom: 1.4pt solid #1b1b1f; padding-bottom: 3mm; margin-bottom: 4mm; }
+.titleblock .sub { font: italic 13.5pt/1.3 var(--serif); color: #44444c; margin: 0 0 2.4mm; }
+.titleblock table { border-collapse: collapse; font: 11pt/1.35 var(--serif); margin: 0; }
+.titleblock td { padding: 0.4mm 5mm 0.4mm 0; vertical-align: top; }
+.titleblock td:first-child { color: #66666e; }
+.abstract { background: #f5f5f8; border-left: 2pt solid #00707a; padding: 2.6mm 4mm; margin: 4mm 0; font-size: 11.5pt; }
+.abstract p:last-child { margin-bottom: 0; }
+nav.toc { font: 10.5pt/1.4 var(--serif); margin: 4mm 0 6mm; columns: 2; column-gap: 8mm; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; }
+nav.toc li { margin: 0; break-inside: avoid; }
+nav.toc li.l3 { padding-left: 4mm; color: #55555d; }
+nav.toc a { color: #0b5cad; }
+code, pre, .mono { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 9.6pt; }
+code { background: #f1f1f4; padding: 0 0.8mm; border-radius: 1mm; }
+pre { background: #f5f5f8; border: 0.5pt solid #dadae0; padding: 2.4mm 3mm; overflow: auto; white-space: pre-wrap; break-inside: avoid; margin: 0 0 3mm; }
+.eq { display: flex; align-items: center; margin: 2.6mm 0 3.2mm; break-inside: avoid; }
+.eq .body { flex: 1 1 auto; overflow-x: auto; overflow-y: hidden; text-align: center; }
+.eq .no { flex: 0 0 12mm; text-align: right; font-family: var(--serif); font-size: 11pt; color: #55555d; }
+.katex { font-size: 1.0em; }
+.eq .katex-display { margin: 0; }
+table { border-collapse: collapse; width: 100%; margin: 1.5mm 0 4mm; font: 10pt/1.3 var(--serif); break-inside: avoid; }
+caption { caption-side: top; text-align: left; font-size: 10.5pt; font-weight: 600; padding: 0 0 1.4mm; color: #2a2a30; }
+th { background: #e9ecf1; text-align: left; font-weight: 700; }
+th, td { border: 0.5pt solid #c6c8d0; padding: 1.1mm 1.8mm; vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+tr:nth-child(even) td { background: #fafafb; }
+.sw { display: inline-block; width: 3.4mm; height: 3.4mm; border: 0.4pt solid #666; vertical-align: -0.5mm; margin-right: 0.5mm; }
+figure { margin: 3mm 0 5mm; break-inside: avoid; text-align: center; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: 10.5pt; line-height: 1.32; text-align: left; margin-top: 1.6mm; color: #2a2a30; }
+figcaption b { color: #00707a; }
+.algo { border-top: 1pt solid #1b1b1f; border-bottom: 1pt solid #1b1b1f; margin: 3mm 0 4mm; padding: 1.6mm 0 1.4mm; break-inside: avoid; font-size: 10pt; }
+.algo-title { font-weight: 700; font-size: 11pt; margin-bottom: 1.2mm; }
+.algo ol { margin: 0; padding-left: 7mm; list-style: decimal; }
+.algo ol ol { list-style: lower-alpha; }
+.algo li { margin: 0.2mm 0; font-family: "DejaVu Sans Mono", monospace; font-size: 8.6pt; line-height: 1.4; }
+.algo li .katex { font-size: 0.98em; }
+ol.refs { padding-left: 8mm; font-size: 10.5pt; line-height: 1.3; }
+ol.refs li { margin-bottom: 1.5mm; }
+ol.refs li::marker { font-family: var(--serif); }
+.note { font-size: 11pt; color: #3a3a42; border-left: 2pt solid #c28e00; padding: 0.6mm 3mm; margin: 2mm 0 3mm; background: #fffaf0; }
+.small { font-size: 10pt; }
+footer.doc { margin-top: 8mm; border-top: 0.6pt solid #cfcfd6; padding-top: 2mm; font: 10pt/1.4 var(--serif); color: #55555d; }
+.webnote { font: 11pt/1.4 var(--serif); background: #eef7f8; border: 0.5pt solid #bcdde0; padding: 2mm 3mm; margin: 0 0 4mm; }
+@media print { .webnote { display: none; } body { max-width: none; padding: 0; } }
+@media screen and (max-width: 640px) { body { font-size: 12pt; padding: 0 3mm; } nav.toc { columns: 1; } .eq .no { flex-basis: 9mm; } }
