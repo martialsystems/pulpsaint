@@ -242,9 +242,9 @@ Their newer parts check that no text blocks overlap or clip across every templat
 
 ## License
 
-Pulpsaint is open source under the [MIT License](LICENSE). Copyright © 2026 Martial Games.
+Pulpsaint is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Copyright © 2026 Martial Games.
 
-MIT requires you to keep the copyright and license notice in every copy or substantial portion of the code. Beyond
+MIT + NO CLAUDE License (MITNC-1.0) requires you to keep the copyright and license notice in every copy or substantial portion of the code. Beyond
 that requirement, if you use Pulpsaint in something you publish, please credit **Martial Games / Pulpsaint** and link
 back to https://github.com/martialsystems/pulpsaint. To cite it in research, use the "Cite this repository" box on
 GitHub, which reads [CITATION.cff](CITATION.cff).
