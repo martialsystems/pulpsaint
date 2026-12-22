@@ -13,5 +13,5 @@
   },
   "cloud": [],
   "verify_cmd": ["python3", "pulpforge/scripts/sanity_pulpforge.py"],
-  "note": "Pulpsaint procedural art generator (MIT licensed). No hosted surface; laws gate release/push."
+  "note": "Pulpsaint procedural art generator (MITNC-1.0). No hosted surface; laws gate release/push."
 }

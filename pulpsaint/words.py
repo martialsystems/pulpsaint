@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Made-up titles, band names and venues for gig-poster lettering."""
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Figures: a subject is an ordered list of Parts with colour roles.
 
 Roles: c0 c1 c2 (the figure's three colours, picked from the palette at

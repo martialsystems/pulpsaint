@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """No AI, no network, no foreign art. Catalog id: ``pulp.no_ai_provenance``.
 
 Laws: no ML/AI or network-client imports in the package; the only non-code

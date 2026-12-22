@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Vector geometry. A Path is a list of closed polygons (float arrays, N x 2).
 
 Fill rule is nonzero winding, so overlapping pieces drawn the same way round

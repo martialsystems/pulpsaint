@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Background builders. Each adds items to a Scene inside a region."""
 from __future__ import annotations
 

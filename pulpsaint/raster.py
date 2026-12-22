@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Our own nonzero-winding scanline rasteriser (numpy only) plus mask tools.
 
 A Path in canvas units is scaled by `k` to pixels and sampled ss x ss per

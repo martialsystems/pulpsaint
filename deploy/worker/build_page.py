@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Writes src/generated.js: the page, palettes, logo and icons the Worker serves
 (from the installed pulpsaint package)."""
 import base64

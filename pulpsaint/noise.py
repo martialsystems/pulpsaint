@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Procedural textures: value noise, domain warp, paper, grain, halftone, Bayer."""
 from __future__ import annotations
 

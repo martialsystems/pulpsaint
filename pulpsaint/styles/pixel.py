@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """True pixel art. The scene is drawn straight onto a small grid (32-128 px
 wide) with hard-edged masks, a fixed indexed palette, 1px outlines, a cleanup
 pass for stray pixels, optional 4x4 Bayer dithering, then a nearest-neighbour

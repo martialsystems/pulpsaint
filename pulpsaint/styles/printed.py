@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Riso / screen-print finish (the default style).
 
 Every item becomes ink coverage. Later inks knock earlier ones out (with a 1px

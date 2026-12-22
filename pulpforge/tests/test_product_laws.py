@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """PulpForge laws: legal states allow, illegal ones fail closed."""
 from __future__ import annotations
 

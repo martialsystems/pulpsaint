@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Text-layout contact sheet: every template with a custom band, the icon template with band, title
 and info all filled in, the same seed with default / bigger and recoloured / swapped text, the none
 boxes, long text and the eight ball. Usage: python tools/contact_sheet_text.py OUT.png [width]"""

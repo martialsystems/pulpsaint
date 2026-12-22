@@ -7,7 +7,7 @@ authors:
   - name: "Martial Games"
 repository-code: "https://github.com/martialsystems/pulpsaint"
 url: "https://pulpsaint.martialgames.net"
-license: MIT
+license-url: "https://github.com/martialsystems/pulpsaint/blob/main/LICENSE"
 version: "1.0.8"
 date-released: "2026-12-06"
 keywords:

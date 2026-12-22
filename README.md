@@ -200,7 +200,7 @@ Under the OFL, artwork made with these fonts is unrestricted. The font files the
 | Law | Blocks when |
 |---|---|
 | `pulp.no_ai_provenance` | an ML/AI or network import, a non-OFL or unlicensed font, or an unexpected image/model asset shows up in the package |
-| `pulp.license_clean` | a runtime dependency declares a copyleft license, an unvetted dependency appears, or LICENSE stops being the MIT License with the Martial Games notice |
+| `pulp.license_clean` | a runtime dependency declares a copyleft license, an unvetted dependency appears, or LICENSE stops being the MIT + NO CLAUDE License (MITNC-1.0) with the Martial Games notice |
 | `pulp.release_ready` | renders stop being deterministic, or the gallery hasn't been visually reviewed (`pulpforge/review.json`) with ≥ 24 images and no open issues |
 
 ```bash

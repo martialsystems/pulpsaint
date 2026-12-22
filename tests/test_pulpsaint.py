@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 import json
 import os
 import pathlib
@@ -801,7 +801,7 @@ def test_footer_has_math_and_donate_links_in_plain_text():
     assert links[0][1] == "/math/pulpsaint-math.pdf"
     assert links[1][1] == GITHUB_URL and "noopener" in links[1][2]
     assert links[2][1] == DONATE_URL and "noopener" in links[2][2]
-    assert "&copy; 2026 Martial Games &middot; code MIT-licensed" in inner
+    assert "&copy; 2026 Martial Games &middot; code MITNC-1.0-licensed" in inner
     assert "<button" not in inner and "<img" not in inner and "<svg" not in inner   # plain text links only
     css = html_text.split("</style>")[0]
     black = _luminance("#000000")
@@ -869,5 +869,5 @@ def test_math_paper_pdf_metadata():
     assert "Martial Games" in text and _not_in_credits()[0] not in text and _not_in_credits()[2] not in text
     for i, pg in enumerate(r.pages):   # the running footer: copyright and page number on every page
         txt = pg.extract_text() or ""
-        assert "2026 Martial Games" in txt and "code MIT-licensed" in txt, f"page {i + 1}"
+        assert "2026 Martial Games" in txt and "code MITNC-1.0-licensed" in txt, f"page {i + 1}"
         assert f"Page {i + 1} of {len(r.pages)}" in txt, f"page {i + 1}"

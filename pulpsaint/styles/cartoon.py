@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Cartoon sticker style: flat opaque fills, cel shading, heavy outer contour
 that thickens on the shadow side, thinner inner lines, glossy highlights.
 Produces a PNG and a matching SVG (vector geometry, same rules)."""
@@ -179,6 +179,6 @@ def render(scene, settings, pal, rng) -> Tuple[Image.Image, str]:
         im = Image.fromarray(out)
     bg = "" if transparent else f'<rect width="{scene.W}" height="{scene.H}" fill="{_hex(pal.paper)}"/>'
     svg_doc = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {scene.W} {scene.H}">'
-               f'<!-- Made with Pulpsaint by Martial Games (MIT License) -->'
+               f'<!-- Made with Pulpsaint by Martial Games (MITNC-1.0) -->'
                f'<defs>{"".join(defs)}</defs>{bg}{"".join(svg)}</svg>')
     return im, svg_doc

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Scene model shared by every style. Coordinates are canonical canvas units;
 each renderer scales them to its own resolution."""
 from __future__ import annotations

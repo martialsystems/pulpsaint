@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Martial Games. MIT License.
+// Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 // Real-browser check of the web UI. usage: node browser_check.mjs BASE_URL OUT_DIR
 // needs puppeteer-core (PUPPETEER_CORE=/path/to/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js) and Chrome.
 const [BASE, OUT] = process.argv.slice(2);

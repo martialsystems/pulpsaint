@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Release / push gate. Catalog id: ``pulp.release_ready``.
 
 Laws: output is deterministic; a person (or agent) actually looked at a

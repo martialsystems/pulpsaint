@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """PulpForge laws discovered by GraphForge ``graphforge-gate``.
 
 States come from pulpforge/probe.py, which reads the real repo, so the gate

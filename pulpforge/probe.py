@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Facts about the real repo that the PulpForge laws judge.
 
 Each function returns plain state for a law graph; nothing here decides."""
@@ -87,7 +87,7 @@ def license_state() -> Dict[str, Any]:
     lic_text = (REPO / "LICENSE").read_text()
     return {"dependency_licenses": deps, "copyleft_deps": copyleft, "missing_deps": missing,
             "unvetted_deps": undeclared_check,
-            "license_mit": lic_text.startswith("MIT License") and "Copyright (c) 2026 Martial Games" in lic_text}
+            "license_mit": lic_text.startswith("MIT + NO CLAUDE License (MITNC-1.0)") and "Copyright (c) 2026 Martial Games" in lic_text}
 
 
 def determinism_state(seeds=(3, 4)) -> Dict[str, Any]:

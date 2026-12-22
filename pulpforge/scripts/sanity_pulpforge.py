@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Sanity: GraphForge importable, PulpForge laws allow the real repo, unit tests pass."""
 from __future__ import annotations
 

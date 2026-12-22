@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Run before pushing or shipping samples: every PulpForge law must allow,
 or this exits non-zero (fail closed). Usage: python3 pulpforge/scripts/release_check.py"""
 from __future__ import annotations

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Ink sets. Each palette is a paper colour, a key (darkest ink) and four inks.
 
 Riso/screen inks are named after the real spot colours they imitate."""

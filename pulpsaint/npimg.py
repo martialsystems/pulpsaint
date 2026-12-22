@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Small numpy-only image helpers (so the project needs no SciPy)."""
 from __future__ import annotations
 

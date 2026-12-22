@@ -1,5 +1,5 @@
-# Copyright (c) 2026 Martial Games. MIT License.
-"""MIT licence with the Martial Games copyright notice, permissive deps only. Catalog id: ``pulp.license_clean``."""
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
+"""MIT + NO CLAUDE License (MITNC-1.0) with the Martial Games copyright notice, permissive deps only. Catalog id: ``pulp.license_clean``."""
 from __future__ import annotations
 
 from graphs._rail import build_rail

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """The subject library. Every creature and object is built here from circles,
 splines and tapered strokes. Unit space: centred on (0, 0), about 1 unit tall.
 Variation comes from the generator passed in, so a seed always gives the same

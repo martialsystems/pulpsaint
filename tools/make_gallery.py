@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Build the review gallery: every style, layout and subject, plus one contact
 sheet per style.  python tools/make_gallery.py OUTDIR"""
 import os

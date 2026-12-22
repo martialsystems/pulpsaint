@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Tiny local web UI on Python's standard http.server. Binds to 127.0.0.1 by
 default, loads nothing from the internet, and renders with the same code as
 the CLI."""
@@ -162,7 +162,7 @@ FIELDS
 <div id="meta"></div>
 </details>
 </form><div id="out"><img id="img" alt="generated art"></div></main>
-<footer><div class="links"><a class="math" href="/math/pulpsaint-math.pdf">Math</a><a class="gh" href="GITHUB_URL" target="_blank" rel="noopener noreferrer">GH</a><a class="donate" href="DONATE_URL" target="_blank" rel="noopener noreferrer">Donate</a></div><div class="copy">&copy; 2026 Martial Games &middot; code MIT-licensed</div></footer>
+<footer><div class="links"><a class="math" href="/math/pulpsaint-math.pdf">Math</a><a class="gh" href="GITHUB_URL" target="_blank" rel="noopener noreferrer">GH</a><a class="donate" href="DONATE_URL" target="_blank" rel="noopener noreferrer">Donate</a></div><div class="copy">&copy; 2026 Martial Games &middot; code MITNC-1.0-licensed</div></footer>
 <script>
 const f=document.getElementById('f');
 const HOSTED=!!window.PS_HOSTED;

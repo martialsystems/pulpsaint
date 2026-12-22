@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Rasterise pulpsaint/static/favicon.svg into the ICO and PNG sizes the web UI serves.
 
 Needs cairosvg (dev only, not a package dependency). Usage:

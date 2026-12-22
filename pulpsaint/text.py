@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Games. MIT License.
+# Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 """Lettering. OFL fonts (bundled with their licences) are converted to outline
 polygons with fontTools; nothing is rendered by a font engine. The pixel style
 uses PIXEL_FONT, a 5x7 bitmap alphabet drawn by hand for this project."""

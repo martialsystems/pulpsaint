@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Martial Games. MIT License.
+// Copyright (c) 2026 Martial Games. MIT + NO CLAUDE License (MITNC-1.0).
 // Hosted Pulpsaint: this Worker serves the page and hands /render.png and /settings.json to a
 // Cloudflare Container that runs the real pulpsaint package. The Container sleeps when idle.
 import { Container, getContainer } from "@cloudflare/containers";
